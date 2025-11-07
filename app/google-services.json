@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "260934362919",
+    "project_id": "appunimes-4f10e",
+    "storage_bucket": "appunimes-4f10e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:260934362919:android:0c8bc78e1681b1e3beab02",
+        "android_client_info": {
+          "package_name": "br.unimes.appunimes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtkrMvbcy25I3PnLV8g08qJ47tUUcVeTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
